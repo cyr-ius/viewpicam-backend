@@ -17,5 +17,5 @@ pydantic-settings==2.16.3
 sqlalchemy==2.1.9
 sqlmodel==0.0.50
 suntime==1.4.0
-uvicorn==0.54.0
+uvicorn==0.55.0
 timezonefinder==9.2.0
